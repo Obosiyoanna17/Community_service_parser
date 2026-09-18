@@ -1,0 +1,9 @@
+framework means it is self-complete. It can handle the frontend 
+React.js - for frontend only
+Next.js allows frontend part of the web app which is what the browser displays and the back end part which powers the backend (for both the frontend and backend). does not depend on the browser to use js. 
+node- chome V8 runtime environment that allows Js and web apps to run outside of the browser
+
+git bash - uses a version control system (git) to manage differnt versions of your projects remotely. Git bash allows you to use git.
+
+Terminal, git bash are examples of command line.
+npm - a command and website that allows you to download different packages of JS/TS
